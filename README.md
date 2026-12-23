@@ -24,6 +24,10 @@ The game lists ultrawide resolutions in its menu, but the levels are black when 
 
 Menus, the map and the cutscenes are 16:9 drawings, so they stay in 16:9 with black side bars.
 
+## Transparency
+
+This mod is vibecoded. I said what I wanted and looked at the results on my screen, but Claude (an AI) wrote the code and ran most of the tests. If you'd rather not run AI-written code, that's fair. All the source is here if you want to read it or [build it yourself](#build-it-yourself), and [what was and wasn't tested](#compatibility-and-limits) is listed below.
+
 ## Install
 
 1. Download **`SMB-Ultrawide.zip`** from the [latest release](https://github.com/anthogoz/super-meat-boy-ultrawide/releases/latest).
