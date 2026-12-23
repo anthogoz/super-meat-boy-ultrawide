@@ -1,0 +1,5 @@
+src/out/
+*.dll
+*.zip
+*.bak
+installed.txt

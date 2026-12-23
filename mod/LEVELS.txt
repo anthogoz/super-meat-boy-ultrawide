@@ -1,0 +1,46 @@
+LEVELS AND THE WIDER VIEW (measured at 21:9)
+============================================
+"4-6x" is the dark world version of level 4-6. These lists were computed from
+the game data for 322 levels. The 322 start views were looked at in 21:9:
+no black screen, no broken picture. The rest of each level was not played
+through. The 151 "Teh Internets" levels were not captured.
+
+1. GROUND EXTENDED TO THE SCREEN EDGES BY THIS MOD (143 levels)
+With ExtendTerrain=1. Drawing only: the added ground is outside the playable
+area and has no effect on the game.
+1-1 1-2 1-3 1-4 1-5 1-6 1-7 1-8 1-9 1-10 1-11 1-12 1-13 1-14 1-15 1-16 1-17
+1-18 1-20 1-1x 1-2x 1-3x 1-4x 1-5x 1-6x 1-7x 1-8x 1-9x 1-10x 1-11x 1-12x 1-13x
+1-14x 1-15x 1-16x 1-17x 1-18x 2-2 2-13 2-18 2-2x 2-13x 3-6 3-9 3-6x 3-9x
+bonus1-7 bonus1-8 bonus1-12 bonus1-15 bonus1-17 bonus1-10x bonus1-17x 6-2 6-4
+boss6 6-2x 6-4x 4bit1 4bit2 4bit3 gameboy1 gameboy2 gameboy3 -1 4-6 4-7 4-9
+4-11 4-13 4-14 4-15 4-16 4-19 4-6x 4-7x 4-9x 4-11x 4-13x 4-14x 4-15x 4-16x
+4-19x gameboy4-1 gameboy4-2 gameboy4-3 retro4-1 retro4-2 retro4-3 4bit4-1
+4bit4-3 2-1 2-3 2-7 2-10 2-11 2-12 2-15 2-17 2-19 boss2 2-1x 2-3x 2-7x 2-10x
+2-12x 2-15x 2-17x 2-19x hretro3 jill1-1 jill1-2 jill1-3 gameboy2-1 gameboy2-2
+gameboy2-3 4bit2-1 4bit2-2 5-6 5-8 5-13 5-18 5-6x 5-8x 5-10x 5-13x 5-18x 5-20x
+retro5-2 kid1-1 kid1-2 kid1-3 -5 3-2 3-10 3-20 3-2x 3-10x 3-19x 3-20x
+gameboy3-1 gameboy3-2 gameboy3-3
+
+2. GROUND THAT ALREADY ENDS INSIDE THE 16:9 PICTURE (88 levels)
+You could already see where it ends in 16:9, so the mod leaves it as drawn.
+retro1-2 retro1-3 bonus1-14 bonus1-19 bonus1-4x bonus1-6x bonus1-7x bonus1-12x
+bonus1-14x bonus1-15x bonus1-18x bonus1-19x retro2-2 4bit4-2 3-15 3-13x 3-15x
+ogmo1 ogmo2 ogmo3 4bit3-1 4bit3-2 4bit3-3 retro3-1 retro3-2 retro3-3 retro1-1
+3-11 3-11x bonus1-4 bonus1-10 bonus1-13 bonus1-18 bonus1-20 bonus1-3x
+bonus1-5x bonus1-8x bonus1-13x bonus1-20x 6-3 6-5 6-3x 6-5x -6 retro2-1
+retro2-3 boss4 fly1 fly2 fly3 -4 2-4 2-4x hretro1 hretro2 4bit2-3 -2 5-2 5-3
+5-4 5-5 5-7 5-15 5-17 5-2x 5-3x 5-4x 5-5x 5-7x 5-15x retro5-3 retro7-1
+retro7-2 retro7-3 3-5 3-12 3-13 3-16 3-17 3-18 3-19 3-5x 3-7x 3-12x 3-16x
+3-17x 3-18x -3
+
+3. LAVA POOLS THAT STOP BEFORE THE EDGE (5 levels)
+Lava is not made of ground tiles, so it is not extended.
+4-6 4-7 4-11 4-6x 4-11x
+
+4. GAME OBJECTS (SAWS, TRAPS...) PROBABLY VISIBLE A LITTLE EARLIER (29 levels)
+In brackets: number of objects in the added area. The physics are the same,
+you just see a bit further. For the original view, choose a 16:9 resolution.
+boss4(9) bonus1-6x(7) -2(4) hretro2(3) 1-3(2) 1-8(2) 1-3x(2) retro1-3(2)
+4-11(2) 4-6x(2) 4-11x(2) 2-4(2) 2-4x(2) 1-14(1) 1-7x(1) 1-12x(1) 1-13x(1)
+1-14x(1) 2-2(1) 2-13x(1) bonus1-12(1) bonus1-15(1) 4-6(1) retro4-3(1) 2-7(1)
+boss2(1) 5-13x(1) 3-12(1) 3-12x(1)
