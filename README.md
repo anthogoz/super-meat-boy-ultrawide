@@ -110,6 +110,10 @@ You need the Visual Studio 2019 Build Tools with the C++ x86 compiler. Run [`src
 | [`src/proxy.c`](src/proxy.c) | The `dinput8.dll` stand-in |
 | [`mod/`](mod) | Installer, settings and text files shipped in the zip |
 
+## License
+
+The code of the mod is released under the [MIT license](LICENSE): you can reuse and change it, as long as you keep the copyright notice. The license does not cover the game or the artwork visible in the screenshots.
+
 ## Legal
 
 Unofficial fan project, not affiliated with or endorsed by Team Meat. Super Meat Boy and the pictures shown in the screenshots belong to their owners. No game file is included: you need your own copy of the game.
